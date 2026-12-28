@@ -1,11 +1,24 @@
 1 echo "Hello," %
+
+
+
   # Cupcake-B | michaelbalahadia076-sudo
   %
 2 shell.c %command%
+
+
 3 command=neofetch
+
+
+
   /\  /\ 
+
+  
  |      |
+
+ 
  |======|
+
 
  
   OS: GekoOS
