@@ -1,4 +1,5 @@
 #windows@local.penguin~$                                                                     
+neofetch                                                                                                                                                                      
 /\|=|/\                                                                                   
 |=====|                                                                                  
 | = = |                                                                                                                                           
